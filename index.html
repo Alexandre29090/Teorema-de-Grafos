@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teorema de Grafos - Calles Interactivas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="intro">
+    <h1>Teorema de Grafos</h1>
+    <p>¿Sabes qué es el Teorema de Grafos?</p>
+    <button onclick="startTutorial(false)">No</button>
+    <button onclick="startTutorial(true)">Sí</button>
+  </div>
+
+  <div id="tutorial" class="hidden">
+    <h2>Aprendamos sobre Grafos</h2>
+    <p id="tutorial-text"></p>
+    <button id="next-btn" onclick="nextStep()">Siguiente</button>
+  </div>
+
+  <div id="interactive" class="hidden">
+    <h2>Mapa Interactivo de Calles</h2>
+    <canvas id="graphCanvas" width="800" height="500"></canvas>
+    <div class="controls">
+      <button onclick="addNode()">Agregar Punto</button>
+      <button onclick="connectNodes()">Conectar Calles</button>
+      <button onclick="shortestPath()">Ruta más corta</button>
+      <button onclick="longestPath()">Ruta más larga</button>
+      <button onclick="clearGraph()">Limpiar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
